@@ -85,5 +85,3 @@ Quiero: 	Que semanalmente me llegue un correo electrónico con los próximos eve
 Criterio de Aceptación	Que el aplicativo envié un correo electrónico los martes a todos los clientes con un resumen de eventos disponibles durante la semana.
 Que los eventos incluidos en correo electrónico estén clasificados por categorías de interés para el cliente.
 
-
-
